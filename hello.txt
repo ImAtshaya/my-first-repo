@@ -1,4 +1,8 @@
 Hello Git 
 Hello Git, this is my second line 
 This line was added directly on GitHub!
+<<<<<<< HEAD
 This line was added on MAIN branch 
+=======
+This line was added on FEATURE branch 
+>>>>>>> feature-greeting
